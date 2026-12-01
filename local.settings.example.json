@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "KEY_VAULT_URL": "https://<your-key-vault-name>.vault.azure.net/",
+    "API_KEY_SECRET_NAME": "TaskApiKey",
+    "API_KEY": "<local-dev-only-key>",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING": "InstrumentationKey=<your-instrumentation-key>;IngestionEndpoint=https://<region>.in.applicationinsights.azure.com/"
+  }
+}
